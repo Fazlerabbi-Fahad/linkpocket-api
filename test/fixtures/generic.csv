@@ -1,0 +1,8 @@
+URL,Title,Tags,Notes,Collection
+https://one.test,One,"a,b","A note over
+two lines",Work / Reports
+example.org/page,Two,,,Work
+ftp://files.test,Files,,,
+,No address,,,
+not a url,Nonsense,,,
+https://one.test/,One again,,,
